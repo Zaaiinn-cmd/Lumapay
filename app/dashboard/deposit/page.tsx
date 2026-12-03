@@ -106,8 +106,8 @@ export default async function DepositPage() {
 
       <DepositCard
         address={wallet.depositAddress ?? ""}
-        network="Solana"
-        supportedTokens={["USDC", "USDT"]}
+        network="Solana Devnet"
+        supportedTokens={["USDC"]}
       />
 
       <DepositHistory
