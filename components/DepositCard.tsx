@@ -150,10 +150,10 @@ export default function DepositCard({
           </div>
 
           <ul className="mt-4 space-y-2 text-sm leading-6 text-gray-300">
-            <li>• Only send USDC or USDT.</li>
-            <li>• Only use the Solana network.</li>
+            <li>• For this Devnet test, only send USDC.</li>
+            <li>• Only use Solana Devnet. Mainnet deposits are not supported here.</li>
             <li>• Deposits on unsupported networks may be permanently lost.</li>
-            <li>• Deposits usually confirm within a few seconds.</li>
+            <li>• LumaPay credits deposits only after transaction verification.</li>
           </ul>
 
         </div>
@@ -184,7 +184,7 @@ export default function DepositCard({
         </div>
 
         <p className="mt-8 text-center text-sm text-gray-500">
-          Scan this QR code to automatically fill your deposit address.
+          This QR code contains your LumaPay deposit wallet address.
         </p>
 
       </div>
