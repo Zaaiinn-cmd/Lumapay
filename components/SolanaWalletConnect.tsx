@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import {
   Connection,
   PublicKey,
@@ -76,6 +77,7 @@ type DepositConfig = {
 };
 
 export default function SolanaWalletConnect() {
+  const router = useRouter();
   const [address, setAddress] = useState<string | null>(null);
   const [connecting, setConnecting] = useState(false);
   const [depositing, setDepositing] = useState(false);
@@ -277,6 +279,7 @@ export default function SolanaWalletConnect() {
           ? `This deposit was already credited. Signature: ${signature}`
           : `Deposit verified: ${verifyBody?.amount ?? amount} USDC. Signature: ${signature}`,
       );
+      router.refresh();
     } catch (err) {
       setError(
         err instanceof Error
