@@ -5,6 +5,7 @@ import { Wallet, History } from "lucide-react";
 import DepositCard from "@/components/DepositCard";
 import DepositHistory from "@/components/DepositHistory";
 import RefreshBalanceButton from "@/components/RefreshBalanceButton";
+import SolanaWalletConnect from "@/components/SolanaWalletConnect";
 
 import { getCurrentWallet } from "@/lib/currentUser";
 import { prisma } from "@/lib/prisma";
@@ -100,6 +101,8 @@ export default async function DepositPage() {
         </div>
 
       </div>
+
+      <SolanaWalletConnect />
 
       <DepositCard
         address={wallet.depositAddress ?? ""}
